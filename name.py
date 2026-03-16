@@ -1,0 +1,2 @@
+HOST = '192.168.0.9' #Your IP
+PORT = 9999 #Port
